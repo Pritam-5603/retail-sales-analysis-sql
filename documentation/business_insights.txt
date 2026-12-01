@@ -1,0 +1,55 @@
+# Retail Sales Analysis System
+## Final Business Insights
+
+### 1. Highest-Revenue Product
+
+**Result:** Laptop — ₹55,000
+
+**Interpretation:**
+The Laptop is the highest-revenue product in the store, generating ₹55,000 in sales. This indicates strong customer demand for 
+this product. The store should maintain sufficient stock to meet future demand.
+
+### 2. Highest-Spending Customer
+
+**Result:** Aman Sharma — ₹66,500
+
+**Interpretation:**
+Aman Sharma is the highest-spending customer, with total purchases worth ₹66,500 across two orders. The store could focus on 
+retaining high-value customers through loyalty programmes and personalised offers.
+
+### 3. Best-Performing Product Category
+
+**Result:** Electronics — ₹80,000
+
+**Interpretation:**
+The Electronics category generates the highest revenue, contributing ₹80,000 to total sales. This suggests that electronic 
+products are an important revenue driver for the store.
+
+### 4. Overall Store Revenue
+
+**Result:** ₹1,02,200
+
+**Interpretation:**
+The store generated total recorded revenue of ₹1,02,200 from its itemised orders. This provides an overview of the store's sales performance across the recorded transactions.
+
+### 5. Average Order Value (AOV)
+
+**Result:** ₹20,440
+
+**Interpretation:**
+The average order value is ₹20,440, meaning each order with recorded items generated approximately this amount in revenue. The 
+store could explore product bundles and cross-selling to increase the average value of future orders.
+
+---
+
+## Conclusion
+
+The analysis shows that Electronics is the strongest-performing product category, while the Laptop is the highest-revenue 
+individual product. Aman Sharma is the highest-spending customer. The store generated ₹1,02,200 in recorded revenue, with an 
+average order value of ₹20,440.
+
+These insights can help the store understand customer spending patterns, identify successful products, and make better inventory 
+and marketing decisions.
+
+**Note:** Revenue and average order value are calculated from orders with recorded order items. The cancelled order without 
+any order items is excluded.
